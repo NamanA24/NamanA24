@@ -37,7 +37,15 @@ Outside code, I lead the Observatory at my university's astronomy club.
 
 ## 🔭 Beyond Code
 
-<!-- Add your sky or APOD blocks here, if you set them up -->
+## 🔭 Beyond Code
+
+**Tonight's sky in Pune**
+<!--SKY_START-->
+<!--SKY_END-->
+
+**NASA's picture of the day**
+<!--APOD_START-->
+<!--APOD_END-->
 
 ---
 

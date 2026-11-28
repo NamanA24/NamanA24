@@ -47,4 +47,8 @@ Outside code, I lead the Observatory at my university's astronomy club.
 
 ---
 
-<div
+---
+
+<div align="center">
+<sub>Open to backend / SDE roles from mid-2027</sub>
+</div>

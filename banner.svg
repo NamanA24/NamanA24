@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200">
+  <style>
+    .s { fill: #fff; animation: tw 3s infinite ease-in-out; }
+    .d1 { animation-delay: 1s; }
+    .d2 { animation-delay: 2s; }
+    @keyframes tw { 0%, 100% { opacity: .15; } 50% { opacity: 1; } }
+    text { font-family: monospace; fill: #e6edf3; }
+  </style>
+  <rect width="900" height="200" fill="#0b1026"/>
+  <circle class="s" cx="60" cy="40" r="2"/>
+  <circle class="s d1" cx="150" cy="150" r="1.5"/>
+  <circle class="s d2" cx="240" cy="60" r="2"/>
+  <circle class="s" cx="330" cy="170" r="1.5"/>
+  <circle class="s d1" cx="600" cy="35" r="2"/>
+  <circle class="s d2" cx="690" cy="140" r="1.5"/>
+  <circle class="s" cx="780" cy="55" r="2"/>
+  <circle class="s d1" cx="850" cy="165" r="1.5"/>
+  <circle class="s d2" cx="520" cy="175" r="1.5"/>
+  <circle class="s" cx="410" cy="30" r="1.5"/>
+  <text x="450" y="98" font-size="36" text-anchor="middle">Naman Agarwal</text>
+  <text x="450" y="132" font-size="16" text-anchor="middle">Backend · Java · AWS · Head of Observatory</text>
+</svg>

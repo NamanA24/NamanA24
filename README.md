@@ -37,8 +37,6 @@ Outside code, I lead the Observatory at my university's astronomy club.
 
 ## 🔭 Beyond Code
 
-## 🔭 Beyond Code
-
 **Tonight's sky in Pune**
 <!--SKY_START-->
 <!--SKY_END-->

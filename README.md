@@ -1,22 +1,20 @@
 # Hi, I'm Naman 👋
 
-Computer Science Student | AI/ML Enthusiast | Aspiring Software Engineer
-
-I am a Final Year Undergraduate Student currently pursuing Bachelor of Technology in Computer Science and Engineering from MIT World Peace University, Pune with CGPA of 8.8 (as of Semester 6). Backend engineering experience in Java, Spring Boot, and AWS, building a custom JWT authentication system and test automation in a live production environment. I take backend problems end to end (design, implementation, testing, deployment), with hands-on experience in REST APIs, RBAC, Docker, and event-driven components (SQS, SNS, Lambda), aiming to reduce cost, latency, and manual overhead.I'm passionate about solving real world problems using AI, data and scalable systems. Currently exploring Machine Learning, Cloud Systems and Backend Development.
+Software Engineering Intern at IDeaS (a SAS company), building backend services in Java on AWS.
+Final-year B.Tech CSE student at MIT World Peace University, Pune (graduating 2027) - CGPA: 8.81.
 
 ## Tech Stack
-- Programming Languages & Concepts: Java, SQL, C++, Python, C | DSA, OOP, DBMS, OS, Microservices
-- Frameworks & Tools: SpringBoot, MySQL, REST API, JWT, JUnit, Maven, Mockito, AWS (EC2, ECS, Lambda, DynamoDB, SQS, SNS), Docker, Git, Github, Jira, BitBucket, Postman, Swagger, Big Data, Tableau, Power BI
-- AI/ML: NumPy, Pandas, Scikit-Learn, Matplotlib, TensorFlow, SHAP, LLM Integration
-- Soft Skills: Leadership, Team Work, Project Management, Communication
+- **Languages:** Java, Python, SQL, C++
+- **Backend:** Spring Boot, REST APIs, JWT, Microservices, Maven
+- **Cloud & DevOps:** AWS (EC2, ECS, Lambda, DynamoDB, SQS, SNS, S3, and other services), Docker, Terraform, Git
+- **Testing:** JUnit, Mockito
+- **AI/ML:** NumPy, Pandas, Scikit-learn, TensorFlow, SHAP
 
 ## Featured Projects
-- Supply Chain Prediction using Explainable AI
-- AI - Driven Cloud Drug Management
-- Secure Smart Campus Placement Portal
+- [Smart Campus Placement Management System](https://github.com/NamanA24/Smart-Campus-Placement-Management-System): role-based placement backend with JWT RBAC (Spring Boot, React, MySQL)
+- [Supply Chain Prediction using Explainable AI](https://github.com/NamanA24/Supply-Chain-Prediction-using-Explainable-AI): delivery-risk model with SHAP explanations (1st place, intra-department competition)
+- [SafeToy AI](https://github.com/NamanA24/SafeToy-AI): edge-to-cloud emotion-aware voice assistant (ESP32-S3, Flask, LLaMA)
+- [AI-driven Drug Management System](https://github.com/NamanA24/AI-driven-Drug-Management-System): event-driven AWS drug inventory (HACKMIT-WPU'25 runner-up)
 
-## Work Experience
-Currently a Software Engineering Intern at IDeaS - A SAS Company (Pune).
-
-## Connect with me
-- LinkedIn: [Naman Agarwal](https://www.linkedin.com/in/naman-agarwal24/)
+## Connect
+[LinkedIn](https://www.linkedin.com/in/naman-agarwal24) · ncgagarwal@gmail.com

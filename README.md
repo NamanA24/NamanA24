@@ -1,20 +1,44 @@
-# Hi, I'm Naman 👋
+<div align="center">
 
-Software Engineering Intern at IDeaS (a SAS company), building backend services in Java on AWS.
-Final-year B.Tech CSE student at MIT World Peace University, Pune (graduating 2027) - CGPA: 8.81.
+![Banner](banner.svg)
 
-## Tech Stack
-- **Languages:** Java, Python, SQL, C++
-- **Backend:** Spring Boot, REST APIs, JWT, Microservices, Maven
-- **Cloud & DevOps:** AWS (EC2, ECS, Lambda, DynamoDB, SQS, SNS, S3, and other services), Docker, Terraform, Git
-- **Testing:** JUnit, Mockito
-- **AI/ML:** NumPy, Pandas, Scikit-learn, TensorFlow, SHAP
+**Software Engineering Intern @ IDeaS (SAS)** · Final-year B.Tech CSE @ MIT-WPU, Pune
 
-## Featured Projects
-- [Smart Campus Placement Management System](https://github.com/NamanA24/Smart-Campus-Placement-Management-System): role-based placement backend with JWT RBAC (Spring Boot, React, MySQL)
-- [Supply Chain Prediction using Explainable AI](https://github.com/NamanA24/Supply-Chain-Prediction-using-Explainable-AI): delivery-risk model with SHAP explanations (1st place, intra-department competition)
-- [SafeToy AI](https://github.com/NamanA24/SafeToy-AI): edge-to-cloud emotion-aware voice assistant (ESP32-S3, Flask, LLaMA)
-- [AI-driven Drug Management System](https://github.com/NamanA24/AI-driven-Drug-Management-System): event-driven AWS drug inventory (HACKMIT-WPU'25 runner-up)
+[LinkedIn](https://www.linkedin.com/in/naman-agarwal24) · [Email](mailto:ncgagarwal@gmail.com)
 
-## Connect
-[LinkedIn](https://www.linkedin.com/in/naman-agarwal24) · ncgagarwal@gmail.com
+</div>
+
+---
+
+## 👋 Hi, I'm Naman
+
+I build backend services in Java on AWS. At IDeaS I work on the RDA team, writing backend services and automated integration tests. I'm graduating in 2027 and looking for backend and software engineering roles.
+
+Outside code, I lead the Observatory at my university's astronomy club.
+
+## 🛠️ Tech Stack
+
+| | |
+|---|---|
+| **Languages** | Java · Python · SQL · C++ |
+| **Backend** | Spring Boot · REST APIs · JWT · Microservices · Maven |
+| **Cloud & DevOps** | AWS (EC2, ECS, Lambda, DynamoDB, SQS, SNS) · Docker · Terraform · Git |
+| **Testing** | JUnit · Mockito |
+| **AI/ML** | Pandas · Scikit-learn · TensorFlow · SHAP |
+
+## 🚀 Featured Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [Smart Campus Placement System](https://github.com/NamanA24/Smart-Campus-Placement-Management-System) | Role-based placement backend with JWT RBAC | Spring Boot, React, MySQL |
+| [AI-driven Drug Management](https://github.com/NamanA24/AI-driven-Drug-Management-System) | Event-driven drug inventory on AWS, HACKMIT-WPU'25 runner-up | IoT Core, Kinesis, Lambda, SageMaker |
+| [Supply Chain Prediction](https://github.com/NamanA24/Supply-Chain-Prediction-using-Explainable-AI) | Delivery-risk model with SHAP, 1st place in the intra-department competition | Python, Scikit-learn, SHAP |
+| [SafeToy AI](https://github.com/NamanA24/SafeToy-AI) | Emotion-aware voice assistant for child safety | ESP32-S3, Flask, LLaMA |
+
+## 🔭 Beyond Code
+
+<!-- Add your sky or APOD blocks here, if you set them up -->
+
+---
+
+<div

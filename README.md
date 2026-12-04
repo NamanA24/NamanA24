@@ -39,8 +39,8 @@ Outside code, I lead the Observatory at my university's astronomy club.
 
 **Tonight's sky in Pune**
 <!--SKY_START-->
-🌘 **Waning Crescent** · Sunset 05:56 PM · Dusk 06:20 PM · Sunrise 06:51 AM  
-<sub>Updated 03 Dec 2026, computed daily by a GitHub Action</sub>
+🌘 **Waning Crescent** · Sunset 05:56 PM · Dusk 06:20 PM · Sunrise 06:52 AM  
+<sub>Updated 04 Dec 2026, computed daily by a GitHub Action</sub>
 <!--SKY_END-->
 
 **NASA's picture of the day**
